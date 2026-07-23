@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS/editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Large generated training artifacts
+hoc_bert_results/
+hoc_pubmedbert_results/
+checkpoint-*/
+*.pt
+*.pth
+*.safetensors
+
+# Hugging Face / ML caches
+.cache/
+runs/
+wandb/
